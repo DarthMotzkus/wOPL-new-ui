@@ -3,7 +3,7 @@
 # wOPL-new-ui
 
 A personal build of **wOPL** for the PlayStation 2, with a reworked interface, focused on 4:3 aspect ratio usage, and a few
-behaviour fixes.
+behavior fixes.
 
 </div>
 
