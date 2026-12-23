@@ -36,7 +36,8 @@ go upstream. This fork exists to keep one specific build reproducible, not to re
   defaulting to whichever slot happens to have a card in it first.
 - No cover-art pre-delay on MMCE devices, which are fast enough not to need it.
 - Per-game settings can be read from a packed `CFG/cfg.tar`, so thousands of small `.cfg`
-  files do not have to live loose on the device.
+  files do not have to live loose on the device. Pack it from inside the folder, as plain
+  ustar: `cd CFG && tar --format=ustar -cf cfg.tar *.cfg`.
 - The last played game is restored even when it is the first entry of the unsorted list —
   previously that one game was silently never remembered. Submitted upstream as
   [ps2homebrew/wOPL#435](https://github.com/ps2homebrew/wOPL/pull/435).

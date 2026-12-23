@@ -43,6 +43,16 @@ These are easy to get wrong and produce a silent "no settings found":
 - Only `.cfg` entries are served from the tar. `.info` files are never read from it and
   must stay loose.
 
+One command, run from a Unix shell, satisfies all three:
+
+```sh
+cd CFG && tar --format=ustar -cf cfg.tar *.cfg
+```
+
+Running it from inside `CFG/` is what keeps the names bare, and `--format=ustar` pins the
+format instead of relying on whatever the local `tar` defaults to. OPL Manager's packer
+does not produce a usable archive: its entries are not stored under the bare name.
+
 ## Upstreamable
 
 Plausibly yes — it mirrors an existing upstream pattern (art and cheat tars) rather than
